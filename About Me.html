@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="profile.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me</title>
+</head>
+<body>
+    <h5>* Profile OF Html * </h5>
+    <nav class="nav-bar">
+        <ol type="A">
+         <a href="#"><li> home :</li></a>
+          <a href="#"><li> about:</li></a> 
+           <a href="#"><li>contact:</li></a></ol>
+    </nav>
+    <div class="main">
+<img src="PHOTO-2025-10-17-05-37-26.jpg" alt="dummy profile">
+<h1> 1 : Name :Azman khan </h1>
+ <h3><b>Bio :</b> </h3> 
+ <p>Im Student Of IVY Roots.</p>
+ <h1>2 : hobbies And interset</h1>
+<p>Im Azman and My hobbies is ply cricket  and and interset become programmer.</p>
+    </div>
+     
+<div class="education">
+    <h2>3 : education:</h2>
+   <ul>1 : matric 2022.</ul>
+   <ul>2: ics 2024.</ul>
+</div>
+<div class="skill">
+<h3>4 :skill :</h3>
+<ul>1:programmer.</ul>
+</div>
+  <h4>4 : EMAIL:</h4>
+ <a href="">ivyroots123@gmail.com</a>
+</div>
+<p>Don't copy rigth</p>
+
+
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+</body>
+</html>
